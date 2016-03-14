@@ -38,3 +38,5 @@ PRINT LIST= Rexe ' ' Rscript ' ' link_file ' ' output_file,
 *{CATALOG_DIR}\CUBE\LINK_CALC.BAT
 
 ```
+
+The application manager does not show input or output files for `PILOT` modules, but the execution order defined between each step indicates that the link capacities are calculated between the *Area Type* application and the *Network* step.
