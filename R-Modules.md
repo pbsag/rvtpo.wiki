@@ -9,7 +9,7 @@ A template for how Cube calls R programs is the highway capacity calculation [`c
 
 The voyager script at step 2 (below) assembles inputs based on the catalog key values, creates a batch script with inputs to the R program, and runs the script.
 
-```c
+```s
 ;FILEO PRINTO[1] = "{SCENARIO_DIR}\OUTPUT\LINK_CAPACITY.PRN"
 ; Do not change filenames or add or remove FILEI/FILEO statements using an editor. Use Cube/Application Manager.
 
