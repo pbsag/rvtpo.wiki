@@ -1,11 +1,13 @@
 Cube's proprietary scripting language – *Voyager* – is not well-suited to certain data analysis and processing tasks. As a result, two modules in the RVTPO model are written in R:
 
-  - Highway capacity calculation: [`calculate_capacitites.R`](https://github.com/pbsag/rvtpo/tree/master/R/calculate_capacities.R)
+  - Highway capacity calculation: [`calculate_capacities.R`](https://github.com/pbsag/rvtpo/tree/master/R/calculate_capacities.R)
   - Household classification model:  [`classification.R`](https://github.com/pbsag/rvtpo/tree/master/R/classification.R)
 
 A full distribution of R version 3.2.2 is included as part of the RVTPO model files. Additionally, there is a distribution of the appropriate version of Rtools for compiling development versions of R libraries. In general it will not be necessary for users to build these libraries, as they are already installed in the R distribution.
 
-A template for how Cube calls R programs is the highway capacity calculation [`calculate_capacitites.R`](https://github.com/pbsag/rvtpo/tree/master/R/calculate_capacities.R). In Cube, this appears in the *Network Processing* application, shown below:
+A template for how Cube calls R programs is the highway capacity calculation [`calculate_capacities.R`](https://github.com/pbsag/rvtpo/tree/master/R/calculate_capacities.R). In Cube, this appears in the *Network Processing* application, shown below:
+
+![Network Processing application](images/network_app.png)
 
 The voyager script at step 2 (below) assembles inputs based on the catalog key values, creates a batch script with inputs to the R program, and runs the script.
 
@@ -25,11 +27,11 @@ link_file = '{SCENARIO_DIR}\Output\link_atype{Year}{Alternative}.DBF'
 output_file = '{SCENARIO_DIR}\Output\link_capacities{Year}{Alternative}.DBF'
 
 ; Write batch file to run R model
-PRINT LIST= Rexe ' ' Rscript ' ' link_file ' ' output_file, 
+PRINT LIST= Rexe ' ' Rscript ' ' link_file ' ' output_file,
  FILE = "{CATALOG_DIR}\CUBE\LINK_CALC.BAT"
   
 ; Duplicate command in print file
-;PRINT LIST= Rexe ' ' Rscript ' ' input_se_file ' ' output_file, 
+;PRINT LIST= Rexe ' ' Rscript ' ' input_se_file ' ' output_file,
 ; PRINTO = 1
 
 ; Run batch file from command line
