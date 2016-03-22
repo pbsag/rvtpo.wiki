@@ -6,9 +6,11 @@ There are two methods of retrieving the RVTPO model files:
 
   1. The [Releases](https://github.com/pbsag/rvtpo/releases) page contains versions of the model at specific points of completion, and users can download the model at those points. See the note about `git lfs` below.
   2. Users may clone the entire repository and its history directly from GitHub using [`git`](https://git-scm.com/download/win). Open the `git-bash` application, navigate to the folder where you wish to install the model, and enter
+
   ```sh
   git clone https://github.com/pbsag/rvtpo
   ```
+
   You may be prompted for your GitHub user name and password if the repository is private.
   
 ## git-lfs
@@ -24,7 +26,7 @@ As a note, `git-lfs` will try to use a credential manager that may be disabled i
 ```sh
 error: external filter git-lfs smudge %f failed 2
 error: external filter git-lfs smudge %f failed
-fatal: ####: smudge filter lfs failed
+fatal: "REPO/URL/": smudge filter lfs failed
 ```
 it may be that `git-lfs` cannot find the proper GitHub credentials. This problem can often be resolved by cloning the repository using your GitHub username in the URL:
 ```sh
