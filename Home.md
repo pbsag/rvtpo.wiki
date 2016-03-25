@@ -3,7 +3,7 @@
 A collaboration between the Virginia Department of Transportation, the Roanoke
 Valley Transportation Planning Organization, and WSP | Parsons Brinckerhoff.
 
-![](./images/rvtpo_splash.png)
+![rvtpo_splash](images/rvtpo_splash.png)
 
 ## Overview
 This website is intended to serve as a user’s guide for application of the
