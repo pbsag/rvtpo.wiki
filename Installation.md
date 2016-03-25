@@ -41,6 +41,7 @@ The top-level model directory is shown below.
 The top-level files are as follows:
 
   - `Base`: Inputs for base scenarios, and where outputs will be written. More details on this folder are on [the catalog and scenarios](Catalog-and-Scenarios) page.
+  - `_extra`: Files that are not necessary to run the model, but that are kept in the repository for convenience.
   - `CUBE`: Model application and script files.
   - `Params`: Calibrated parameters for the sub-models. In general, users will not use this folder, but details on individual files are on each sub-model's individual manual page.
   - `R`: R executable and script files. More details on this folder are on the [R modules](R-Modules) page.
