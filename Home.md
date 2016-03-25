@@ -33,11 +33,7 @@ The second section gives detail on the individual sub-modules:
   - [Feedback Loop](Feedback)
   - [Transit paths and assignment](Transit)
 
-### System Requirements
-The model was developed on the following platform, and has not been tested on others.
 
-  - Windows 7 64-bit operating system
-  - Cube Version 6.1.1
 
 
 ### Print version of this guide
