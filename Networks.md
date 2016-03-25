@@ -20,7 +20,6 @@ file, for the two scenarios delivered with the model.
 
 
 ### Network Fields
-The network fields g
 The fields in the network are shown in the table below.
 
 |Field      |Description                                                               |
