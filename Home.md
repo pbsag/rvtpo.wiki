@@ -3,7 +3,7 @@
 A collaboration between the Virginia Department of Transportation, the Roanoke
 Valley Transportation Planning Organization, and WSP | Parsons Brinckerhoff.
 
-![rvtpo_splash](images/rvtpo_splash.png)
+![](images/rvtpo_splash.png)
 
 ## Overview
 This website is intended to serve as a user’s guide for application of the
@@ -14,7 +14,7 @@ parameters, executing a model run, and reviewing output summaries and
 performance measures. The guide is part of a [GitHub repository](https://github.com/pbsag/rvtpo)
 that contains the complete model source code.  
 
-This guide is broken into two primary sections, navigable by the sidebar to the right. 
+This guide is broken into two primary sections, navigable by the sidebar to the right.
 Chapter 2 of this document
 provides step-by-step instructions for installing the model on the user’s
 computer and setting necessary parameters required by TransCAD to run the FBRMPO

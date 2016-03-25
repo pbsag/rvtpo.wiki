@@ -3,10 +3,10 @@
 
 ## Model Contents and Structure
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
+  - [Git and GitHub](Git-and-GitHub)
+  - [R Modules](R-Modules)
+  - [Building the User's Guide Document](Building-Users-Guide)
   
-### Input Files
-  - [Highway and Transit Networks](Networks)
-  - [Socioeconomic Data](Socioeconomic Data)
   
 ## Model Stages
   - [Network Setup](Network-Setup)
@@ -19,8 +19,6 @@
   - [Feedback Loop](Feedback)
   - [Transit](Transit)
   
-
-## Meta
-  - [Git and GitHub](Git-and-GitHub)
-  - [R Modules](R-Modules)
-  - [Building the User's Guide Document](Building-Users-Guide)
+### Inputs and Parameters
+  - [Highway and Transit Networks](Networks)
+  - [Socioeconomic Data](Socioeconomic Data)
