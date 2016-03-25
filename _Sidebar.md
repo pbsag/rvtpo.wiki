@@ -1,9 +1,25 @@
 # User's Guide
   - [Home](Home)
 
-## Modules
+## Model Contents and Structure
+  - [Catalog and Scenario Manager](Catalog-and-Scenarios)
+  
+### Input Files
+  - [Highway and Transit Networks](Networks)
+  - [Socioeconomic Data](Socioeconomic Data)
+  
+## Model Stages
+  - [Network Setup](Network-Setup)
+  - [Trip Production](Trip-Production)
+  - [External and CV Trips](External-CV)
+  - [Trip Distribution](Trip-Distribution)
+  - [Mode Choice](Mode-Choice)
+  - [Time-of-Day](Time-of-Day)
+  - [Highway Assignment](Highway Assignment)
+  - [Transit](Transit)
+  
 
-## Software
+## Meta
   - [Git and GitHub](Git-and-GitHub)
   - [R Modules](R-Modules)
-  - [Building the User's Guide](Building-Users-Guide)
+  - [Building the User's Guide Document](Building-Users-Guide)
