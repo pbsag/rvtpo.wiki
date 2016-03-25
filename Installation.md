@@ -32,11 +32,35 @@ There are two methods of retrieving the RVTPO model files:
   You may be prompted for your GitHub user name and password if the repository
   is private.
 
-  
+
+## Opening the Model
+The top-level model directory is shown below.
+
+![Top-level folder](images/landing_dir.png)
+
+The top-level files are as follows:
+
+  - `Base`: Inputs for base scenarios, and where outputs will be written. More details on this folder are on [the catalog and scenarios](Catalog-and-Scenarios) page.
+  - `CUBE`: Model application and script files.
+  - `Params`: Calibrated parameters for the sub-models. In general, users will not use this folder, but details on individual files are on each sub-model's individual manual page.
+  - `R`: R executable and script files. More details on this folder are on the [R modules](R-Modules) page.
+  - `Report`: Report templates for default Cube report files.
+  - `README.md`: A top-level README file written in Markdown, visible on the GitHub project home page.
+  - `roanoke.cat`: The CUBE catalog file.
+
+To begin using the model, double-click on `roanoke.cat`. Alternatively, you may
+open the catalog by navigating to it from the CUBE open file dialog.
+
+When you open the model catalog in Cube for the first time, Cube will invite
+you to update the paths in the model source files. This is not a problem, but
+can be avoided by installing the model to `C:\projects\roanaoke\`, which
+matches the path used in development.
+
 ### git-lfs
 The model files [include a complete R installation](R-Modules.md). Rather than
-track the 18,000 individual files, the installation is zipped in the repository
-at [`R/R.zip`](https://github.com/pbsag/rvtpo/blob/master/R/R.zip). This file is
+track the 18,000 individual files that come with R, the installation is zipped
+in the repository at
+[`R/R.zip`](https://github.com/pbsag/rvtpo/blob/master/R/R.zip). This file is
 too large to be stored on GitHub, however, so we use
 [`git-lfs`](https://git-lfs.github.com).
 
@@ -63,9 +87,3 @@ the URL:
 ```sh
 git clone https://username@github.com/pbsag/rvtpo
 ```
-
-## Opening the Model
-When you open the model catalog in Cube for the first time, Cube will invite
-you to update the paths in the model source files. This is not a problem, but
-can be avoided by installing the model to `C:\projects\roanaoke\`, which
-matches the development path.

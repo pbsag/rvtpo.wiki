@@ -2,7 +2,7 @@
   - [Home](Home)
 
 ## 1 Model Use
-  - [Setup](Git-and-GitHub)
+  - [Setup and Organization](Installation)
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
   - [R Modules](R-Modules)
   - [Building the User's Guide Document](Building-Users-Guide)
