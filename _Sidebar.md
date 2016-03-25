@@ -1,14 +1,14 @@
 # User's Guide
   - [Home](Home)
 
-## Model Contents and Structure
+## 1 Model Use
+  - [Setup](Git-and-GitHub)
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
-  - [Git and GitHub](Git-and-GitHub)
   - [R Modules](R-Modules)
   - [Building the User's Guide Document](Building-Users-Guide)
   
   
-## Model Stages
+## 2 Model Stages
   - [Network Setup](Network-Setup)
   - [Trip Production](Trip-Production)
   - [External and CV Trips](External-CV)

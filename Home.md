@@ -7,27 +7,37 @@ Valley Transportation Planning Organization, and WSP | Parsons Brinckerhoff.
 
 ## Overview
 This website is intended to serve as a user’s guide for application of the
-Roanoke Valley Transportation Planning Organization (RVTPO).  It provides
-relevant information necessary to understand how the model is applied through a
-Graphical User Interface (GUI), including creating scenarios, setting
-parameters, executing a model run, and reviewing output summaries and
-performance measures. The guide is part of a [GitHub repository](https://github.com/pbsag/rvtpo)
-that contains the complete model source code.  
+Roanoke Valley Transportation Planning Organization (RVTPO) travel demand model.
+It provides relevant information necessary to understand how the model is
+applied through a Graphical User Interface (GUI), including creating scenarios,
+setting parameters, executing a model run, and reviewing output summaries and
+performance measures. The guide is part of a
+[GitHub repository](https://github.com/pbsag/rvtpo) that contains the complete model
+source code.  
 
 This guide is broken into two primary sections, navigable by the sidebar to the right.
-Chapter 2 of this document
-provides step-by-step instructions for installing the model on the user’s
-computer and setting necessary parameters required by TransCAD to run the FBRMPO
-Model. After following these steps the user is ready to execute a model run.
-Chapter 3 describes the model application process for the base year along with
-the required input data.  After following the steps in this chapter, the user
-should be able to successfully execute a base year model run.  
+
+The first section contains instructions for using the model, including:
+  - [downloading and installing the model files](Installation.md)
+  - [creating and running scenarios](Catalog-and-Scenario)
+  - reading and modifying input files
+
+The second section gives detail on the individual sub-modules:
+  - [Network Setup](Network-Setup)
+  - [Trip Production](Trip-Production)
+  - [External and CV Trips](External-CV)
+  - [Trip Distribution](Trip-Distribution)
+  - [Mode Choice](Mode-Choice)
+  - [Time-of-Day](Time-of-Day)
+  - [Highway Assignment](Highway Assignment)
+  - [Feedback Loop](Feedback)
+  - [Transit paths and assignment](Transit)
 
 ### System Requirements
-The model was developed on the following platform, and
+The model was developed on the following platform, and has not been tested on others.
 
   - Windows 7 64-bit operating system
-
+  - Cube Version 6.1.1
 
 
 ### Print version of this guide
