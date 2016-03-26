@@ -1,7 +1,7 @@
 The first step in the RVTPO model is a network setup step, which accomplishes a number of tasks.
 
 ## Area Type
-The RVTPO model classifies zones and neighboring links by area type to use in [link capacity calculations]().
+The RVTPO model classifies zones and neighboring links by area type to use in [link capacity calculations](Network-Setup#link-capacity-calculations).
 
 The VDOT policy manual provides an area type classification table mapping levels
 of employment density and population density to five area types. The types are:
@@ -13,13 +13,13 @@ of employment density and population density to five area types. The types are:
   
 The RVTPO model calculates an area type index based on socioeconomic activity
 surrounding a zone; values of this index determine the model area type,
-calibrated against current conditions. The index for a zone `i` is:
+calibrated against current conditions. The index for a zone `z` is:
 
 ![](images/at_equation.png)
 
 Where
-  - `I` is the set of zones near to `i`, defined as within one and a half miles. Users can adjust this   - value with the `Radius` key in the [model catalog](Catalog-and-Scenarios).
-  - `HH`	 is the number of households in the zone.
+  - `I` is the set of zones near to `z`, defined as within one and a half miles. Users can adjust this value with the `Radius` key in the [model catalog](Catalog-and-Scenarios), though this is not recommended.
+  - `HH` is the number of households in the zone.
   - `EMP` is the number of jobs in the zone.
   - `alpha` is an optional constant relating the relative importance of employment to households in determining area type. This is currently set to 1.
   - `Area` is the area of the TAZ in acres.
