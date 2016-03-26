@@ -44,5 +44,23 @@ The figure following gives the location of these zones.
 
 ## Link Capacity Calculations
 
+The RVTPO model calculates link capacities using an [R package](R-Modules) called `hcmr` that
+is installed with the model's R library. This package was funded by the North
+Carolina DOT and intends to represent the 2010 Highway Capacity Manual facility
+capacity methodology, adapted for planning purposes. Details on the methodology
+are available in the [package manual](includes/hcmr-manual.pdf).
 
-## Initial Skims
+The package [calculates](https://github.com/pbsag/rvtpo/blob/master/R/calculate_capacities.R) free-flow speed and capacity at level of service D and E
+based on the [link attributes](Networks):
+
+  - `FACTYPE`: facility type
+  - `LANES`: number of one-way lanes
+  - `POST_SPD`: posted speed limitation
+  - `ATYPE`: calculated area type, see [above](Network-Setup#area-type).
+  
+Additionally, the calculation assumes that the terrain is "rolling" throughout the RVTPO region.
+
+## Initial skims
+
+As the last step in network setup, the RVTPO model computes initial travel time
+and distance skims based on the free-flow speed determined [above](Network-Setup#link-capacity-calculations). These speeds are used in the initial trip distribution and mode choice models, before model [feedback](Feedback).
