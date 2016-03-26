@@ -1,6 +1,4 @@
 
-## Intro
-
 The RVTPO model uses a destination choice framework for trip distribution;
 a destination choice model is a logit model that allows for the
 consideration of a greater number of independent variables for estimating trip
