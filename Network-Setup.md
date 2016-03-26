@@ -1,5 +1,48 @@
-Calculate area type
+The first step in the RVTPO model is a network setup step, which accomplishes a number of tasks.
 
-Calculate link capacities and free-flow speeds
+## Area Type
+The RVTPO model classifies zones and neighboring links by area type to use in [link capacity calculations]().
 
-Build initial time and distance skims
+The VDOT policy manual provides an area type classification table mapping levels
+of employment density and population density to five area types. The types are:
+  1.	CBD - note that this is reserved for manually defined areas.
+  2.	Urban
+  3.	Exurban (dense suburban)
+  4.	Suburban
+  5.	Rural
+  
+The RVTPO model calculates an area type index based on socioeconomic activity
+surrounding a zone; values of this index determine the model area type,
+calibrated against current conditions. The index for a zone `i` is:
+
+![](images/at_equation.png)
+
+Where
+  - `I` is the set of zones near to `i`, defined as within one and a half miles. Users can adjust this   - value with the `Radius` key in the [model catalog](Catalog-and-Scenarios).
+  - `HH`	 is the number of households in the zone.
+  - `EMP` is the number of jobs in the zone.
+  - `alpha` is an optional constant relating the relative importance of employment to households in determining area type. This is currently set to 1.
+  - `Area` is the area of the TAZ in acres.
+  
+In this way, the index is a spatial moving average of the household and
+employment density.  The table below shows the area type indexes in the RVTPO
+model, as well as the number of zones in the model resulting from these
+definitions in the base year. These index values are set in the
+[Params/AT.dbf](https://github.com/pbsag/rvtpo/blob/master/Params/AT.dbf).
+The figure following gives the location of these zones.
+
+| Area Type | Description | Index Value | Count |
+|-----------|-------------|-------------|-------|
+| 5         | Rural       | 0           | 28    |
+| 4         | Suburban    | 0.5         | 135   |
+| 3         | Exurban     | 5           | 28    |
+| 2         | Urban       | 7           | 14    |
+| 1         | CBD         | 30          | 0     |
+
+![Zonal area types.](images/fig_areacuts.png)
+
+
+## Link Capacity Calculations
+
+
+## Initial Skims
