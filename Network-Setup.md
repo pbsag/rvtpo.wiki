@@ -1,10 +1,30 @@
 The first step in the RVTPO model is a network setup step, which accomplishes a number of tasks.
 
+![Network setup application](images/io_network.png)
+
+**Inputs**
+
+  - `Input/highway.net` Starting highway network for the scenario.
+  - `Input/se.dbf` Socioeconomic file for the scenario
+  
+**Parameters**
+
+  - [`AT.dbf`](https://github.com/pbsag/rvtpo/blob/master/Params/AT.dbf) Area type index parameters.
+
+**Outputs**
+
+  - `Output/RVTPOBase{Year}{Alternative}.NET` Network with area types, free-flow speeds, and capacities.
+  - `Output/ZONAL AT{Year}{Alternative}.DBF` Zonal database with area types.
+  - `Output\IMPED11.MAT` Free-flow travel time and distance skims.
+
+> The names of output files are partially dependent on the catalog keys.
+
 ## Area Type
 The RVTPO model classifies zones and neighboring links by area type to use in [link capacity calculations](Network-Setup#link-capacity-calculations).
 
 The VDOT policy manual provides an area type classification table mapping levels
 of employment density and population density to five area types. The types are:
+
   1.	CBD - note that this is reserved for manually defined areas.
   2.	Urban
   3.	Exurban (dense suburban)
@@ -18,6 +38,7 @@ calibrated against current conditions. The index for a zone `z` is:
 ![](images/at_equation.png)
 
 Where
+
   - `I` is the set of zones near to `z`, defined as within one and a half miles. Users can adjust this value with the `Radius` key in the [model catalog](Catalog-and-Scenarios), though this is not recommended.
   - `HH` is the number of households in the zone.
   - `EMP` is the number of jobs in the zone.
