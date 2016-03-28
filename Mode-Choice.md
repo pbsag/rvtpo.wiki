@@ -38,7 +38,7 @@ the utility utility expression for each available mode is specified as a linear
 function which incorporates a range of variable types, including time, cost,
 locational measures, and the socio-economic characteristics of the traveler.
 
-![](images/m_utility)
+![](images/m_utility.png)
 
 Where:
 
