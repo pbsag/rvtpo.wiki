@@ -1,8 +1,32 @@
+The RVTPO contains a nested logit choice model for trips to choose the most likely mode for their trips. This model takes place in two steps:
+
+  1. The mode choice logsum application calculates choice probabilities based on travel time and costs between zones.
+  2. The mode choice model application applies these probabilities to convert trips by purpose into trips by purpose and mode.
 
 
-The mode choice structure for the RVTPO mode choice model is a simple nested logit model, shown in the figure below:
+![Mode choice logsum calculator application.](images/io_modechoice.png)
+![Mode choice model application.](images/io_modechoice.png)
 
-![RVTPO nested logit structure](images/mc_structure.png)
+**Inputs**
+
+  - [`Input\TrnWalkPercent.dbf`](https://github.com/pbsag/rvtpo/blob/master/Base/Input/TrnWalkPercent.dbf) Zonal walk percent and parking cost parameters.
+  - `OUTPUT/@hwySkim@` Travel time matrix. In the initial run this is the free-flow travel time. [Feedback](Feedback) runs will use congested skims.
+  - `OUTPUT/Dest_@PURP@.MAT` Production-attraction matrix by purpose.
+  
+**Parameters**
+
+  - [`Params/mc/`](https://github.com/pbsag/rvtpo/blob/master/Params/mc) Area type index parameters.
+
+**Outputs**
+
+  - `OUTPUT\@PURP@_MCTRIPS.MAT` Production-attraction matrix by purpose and mode.
+  - Network with area types, free-flow speeds, and capacities.
+  - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
+
+
+The nesting structure is defined as:
+
+  ![RVTPO nested logit structure](images/mc_structure.png)
 
 In logit models, the probability of selecting an alternative `i` is a function of the
 utility of `i` - `U_i` - compared against the utility of all possible
@@ -17,6 +41,7 @@ locational measures, and the socio-economic characteristics of the traveler.
 ![](images/m_utility)
 
 Where:
+
   - `U_i`	is the utility for mode `i`
   - `B_0`	is a constant specific to mode `i` that captures the overall effect of any significant variables that are missing or unexplained in the expression (e.g., comfort, convenience, safety).
   - `B_1` is a set coefficients describing the level-of-service (in travel time) provided by mode i (e.g., in-vehicle time, wait time, walk time)
