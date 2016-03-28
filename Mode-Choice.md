@@ -9,7 +9,7 @@ The RVTPO contains a nested logit choice model for trips to choose the most like
 
 **Inputs**
 
-  - [`Input\TrnWalkPercent.dbf`](https://github.com/pbsag/rvtpo/blob/master/Base/Input/TrnWalkPercent.dbf) Zonal walk percent and parking cost parameters.
+  - [`Input/TrnWalkPercent.dbf`](https://github.com/pbsag/rvtpo/blob/master/Base/Input/TrnWalkPercent.dbf) Zonal walk percent and parking cost parameters.
   - `OUTPUT/@hwySkim@` Travel time matrix. In the initial run this is the free-flow travel time. [Feedback](Feedback) runs will use congested skims.
   - `OUTPUT/Dest_@PURP@.MAT` Production-attraction matrix by purpose.
   
@@ -19,7 +19,7 @@ The RVTPO contains a nested logit choice model for trips to choose the most like
 
 **Outputs**
 
-  - `OUTPUT\@PURP@_MCTRIPS.MAT` Production-attraction matrix by purpose and mode.
+  - `OUTPUT/@PURP@_MCTRIPS.MAT` Production-attraction matrix by purpose and mode.
   - Network with area types, free-flow speeds, and capacities.
   - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
 

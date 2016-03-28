@@ -7,7 +7,7 @@ The RVTPO model converts daily productions and attractions into trips from origi
 | PM          | 3:00pm – 6:59pm  |
 | Night (NT)  | 7:00pm – 5:59am  |
 
-[Time-of-Day model application.](images/io_tod.png)
+![Time-of-Day model application.](images/io_tod.png)
 
 **Inputs**
 
