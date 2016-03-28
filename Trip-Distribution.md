@@ -1,6 +1,26 @@
 
-The RVTPO model uses a destination choice framework for trip distribution;
-a destination choice model is a logit model that allows for the
+The RVTPO model uses a destination choice framework for trip distribution.
+
+![Trip distribution application.](io_distribution.png)
+
+The model loops over trip purposes, so the `@PURP@` variable refers to any/all purposes.
+
+**Inputs**
+
+  - `OUTPUT/HH_PROD.DBF` Household trip productions by purpose.
+  - `OUTPUT/se_classified_{year}{Alternative}.dbf` Socioeconomic data table with household classification.
+  - `OUTPUT/@MCLS_MAT@_MCLS.MAT` Log sum matrix from mode choice model.
+  - `OUTPUT/op_Hwyskim.MAT` and `OUTPUT\pk_Hwyskim.MAT` Peak and off-peak highway skims.
+  
+**Parameters**
+
+  - [`Params/DESTCHOICE_PARAMETERS.DBF`](https://github.com/pbsag/rvtpo/blob/master/Params/DESTCHOICE_PARAMETERS.DBF) Destination choice model parameters.
+  
+**Outputs**
+
+    - `OUTPUT/Dest_@PURP@.MAT` Production-attraction matrix by purpose.
+
+A destination choice model is a logit model that allows for the
 consideration of a greater number of independent variables for estimating trip
 distribution, including the logsum quantities output from the mode choice model.
 The inclusion of the logsum variable makes the distribution of trips sensitive
@@ -80,4 +100,4 @@ The calibrated destination choice model parameters are found in [`Params/DESTCHO
 | 6-7 mile            | 0.05      | 0.07388   | 0.476122  | 0.54     |
 
 The shadow price is calculated dynamically within the model, but there is a
-template framework that the model uses at [`Params/HBW_shadowPrice.dbf`](https://github.com/pbsag/rvtpo/blob/master/Params/HBW_shadowPrice.dbf), and are reproduced in the table below.
+template framework that the model uses at [`Params/HBW_shadowPrice.dbf`](https://github.com/pbsag/rvtpo/blob/master/Params/HBW_shadowPrice.dbf).
