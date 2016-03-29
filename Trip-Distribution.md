@@ -1,7 +1,7 @@
 
 The RVTPO model uses a destination choice framework for trip distribution.
 
-![Trip distribution application.](io_distribution.png)
+![Trip distribution application.](images/io_distribution.png)
 
 The model loops over trip purposes, so the `@PURP@` variable refers to any/all purposes.
 

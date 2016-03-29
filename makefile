@@ -1,16 +1,18 @@
 
 MASTER = rvtpo_usersguide.pdf
-MDFILES := $(wildcard *.md)
-TEXFILES := $(wildcard *.tex)
+
+HOMEDIR = .
+MDFILES := $(wildcard $(HOMEDIR)/*.md)
+TEXFILES := $(MDFILES:$(HOMEDIR)/%.md=$(HOMEDIR)/%.tex)
 
 all: $(MASTER)
 	@ make clean
 	
-$(MASTER): rvtpo_usersguide.tex $(wildcard *.tex)
+$(MASTER): rvtpo_usersguide.tex $(TEXFILES)
 	@echo Building $@
 	@texi2pdf $< >/dev/null
 	
-%.tex: %.md
+$(TEXFILES): $(HOMEDIR)/%.tex: $(HOMEDIR)/%.md
 	@echo knit $@ from $<
 	pandoc -f markdown -t latex $< | cat > $@
 	
