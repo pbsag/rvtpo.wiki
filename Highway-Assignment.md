@@ -53,8 +53,8 @@ formulation of this function is shown below.
 
 Where:
 
-	- `T_c` congested link travel time
-	- `T_0` initial link (free flow) travel time
+  - `T_c` congested link travel time
+  - `T_0` initial link (free flow) travel time
   - `V` assigned traffic volume
   - `C` link capacity
   - `a`, `b` calibration parameters
