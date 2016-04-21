@@ -28,6 +28,8 @@ The RVTPO model converts daily productions and attractions into trips from origi
   - `Output/OP_Transit.MAT` Off-peak transit OD matrix.
 
 The time of day factors are applied by period, and simultaneously convert production-attraction flows to origin-destination flows by time of day.
+
+> this table does not translate well into the text, can it be cleaned up?
   
   | purp       | AM      | MD      | PM      | NT      | Daily |
   |------------|---------|---------|---------|---------|-------|
