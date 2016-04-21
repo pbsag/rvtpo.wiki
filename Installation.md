@@ -33,7 +33,7 @@ There are two methods of retrieving the RVTPO model files:
 
   You may be prompted for your GitHub user name and password if the repository
   is private.
-
+> I think you should say you will be prompted since the repository is private
 
 ## Opening the Model
 The top-level model directory is shown below.
