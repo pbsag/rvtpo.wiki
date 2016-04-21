@@ -1,3 +1,6 @@
+> here also we need to be clear about the variables that are allowed to change for any given scenario
+
+
 The RVTPO model uses socioeconomic tables defined by the MPO. The starting
 variables are shown in the table below.
 
