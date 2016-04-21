@@ -1,3 +1,4 @@
+> I think we need to be more clear on what values need to be coded for a new scenario, both for highways and transit
 
 ## Highway Networks
 
