@@ -1,5 +1,7 @@
 The RVTPO model uses CUBE's catalog, scenario, and application managers to handle model inputs and outputs.
 
+>from this i get how to set up a scenario to run, but nothing about which files can be changed and what within those files can be changed. i think we need a section that talks about changes to land use data, highway network, and transit network. For example, to run a land use scenario change edit this file and these fields. To run a highway change, edit this file and these fields. Make sense?
+
 ## Setting up Scenarios
 The scenario manager, in the image below, shows all of the scenarios that are included in the local Cube `Base/` folder. The RVTPO model distribution includes two scenarios:
 
