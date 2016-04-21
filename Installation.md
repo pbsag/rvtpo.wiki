@@ -10,6 +10,8 @@ The model was developed on the following platform, and has not been tested on ot
 ## Retrieving the Model Files
 The RVTPO model files are distributed and improved using [GitHub](https://training.github.com/classes/introduction/).
 
+> add discussion of private repo
+
 GitHub has two types of repositories: public and private. Code on public
 repositories may be downloaded by anyone, and any GitHub user can file issues or
 follow discussions related to the model software. Code in private repositories
