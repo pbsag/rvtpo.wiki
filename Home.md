@@ -18,9 +18,8 @@ source code.
 This guide is broken into two primary sections, navigable by the sidebar to the right.
 
 The first section contains instructions for using the model, including:
-> the links for this section (and perhaps the next) need to be repaired
 
-  - [downloading and installing the model files](Installation.md)
+  - [downloading and installing the model files](Installation.)
   - [creating and running scenarios](Catalog-and-Scenario)
   - reading and modifying input files
 
