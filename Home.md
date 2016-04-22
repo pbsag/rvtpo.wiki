@@ -19,7 +19,7 @@ This guide is broken into two primary sections, navigable by the sidebar to the 
 
 The first section contains instructions for using the model, including:
 
-  - [downloading and installing the model files](Installation.)
+  - [downloading and installing the model files](Installation)
   - [creating and running scenarios](Catalog-and-Scenario)
   - reading and modifying input files
 
