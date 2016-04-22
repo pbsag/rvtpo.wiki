@@ -14,7 +14,7 @@ To change scenarios, simply double-click on the scenario's name in this manager.
 
 To create a new scenario,
 
-  1. Go to the `Scenario` tab at the top of the cube application, and either add a child scenario or append/insert a sibling scenario.
+  1. Go to the `Scenario` tab at the top of the cube application, and either add a child scenario or append/insert a sibling scenario.</br>
   ![Add scenario dialog](images/new_scenario.png)
   2. A dialog will appear inviting you to describe the scenario. Enter a description that will be useful to you and those coming after you.
   ![Scenario description dialog](images/describe_scenario.png)
