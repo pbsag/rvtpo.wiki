@@ -29,15 +29,14 @@ The RVTPO model converts daily productions and attractions into trips from origi
 
 The time of day factors are applied by period, and simultaneously convert production-attraction flows to origin-destination flows by time of day.
 
-> this table does not translate well into the text, can it be cleaned up?
   
-  | purp       | AM      | MD      | PM      | NT      | Daily |
-  |------------|---------|---------|---------|---------|-------|
-  | HBWPA      | 0.36428 | 0.07183 | 0.04151 | 0.02238 | 0.5   |
-  | HBWAP      | 0.00446 | 0.08215 | 0.0566  | 0.35679 | 0.5   |
-  | HBOPA      | 0.13377 | 0.16983 | 0.04945 | 0.14696 | 0.5   |
-  | HBOAP      | 0.04231 | 0.15384 | 0.11683 | 0.18702 | 0.5   |
-  | HBSchoolPA | 0.4765  | 0.00389 | 0       | 0.01961 | 0.5   |
-  | HBSchoolAP | 0       | 0.23583 | 0.03749 | 0.22668 | 0.5   |
-  | NHBPA      | 0.0833  | 0.24285 | 0.03133 | 0.14251 | 0.5   |
-  | NHBAP      | 0.0833  | 0.24285 | 0.03133 | 0.14251 | 0.5   |
+| purp       | AM      | MD      | PM      | NT      | Daily |
+|------------|---------|---------|---------|---------|-------|
+| HBWPA      | 0.36428 | 0.07183 | 0.04151 | 0.02238 | 0.5   |
+| HBWAP      | 0.00446 | 0.08215 | 0.0566  | 0.35679 | 0.5   |
+| HBOPA      | 0.13377 | 0.16983 | 0.04945 | 0.14696 | 0.5   |
+| HBOAP      | 0.04231 | 0.15384 | 0.11683 | 0.18702 | 0.5   |
+| HBSchoolPA | 0.4765  | 0.00389 | 0       | 0.01961 | 0.5   |
+| HBSchoolAP | 0       | 0.23583 | 0.03749 | 0.22668 | 0.5   |
+| NHBPA      | 0.0833  | 0.24285 | 0.03133 | 0.14251 | 0.5   |
+| NHBAP      | 0.0833  | 0.24285 | 0.03133 | 0.14251 | 0.5   |
