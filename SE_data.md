@@ -29,7 +29,30 @@ variables are shown in the table below.
 |SG_NAME  |           |Name of the special generator  |
 |ID       |           |ID for R plotting              |
 
+Note that the `POP` variable represents "population in households." This
+excludes "population in group quarters," or people living in prisons, college
+dormitories,  monastic institutions, etc. Census statistics typically report
+"Total population," and these other two categories separately.
 
 Special generators are regional malls, colleges, and other types of destinations
 that likely have special trip attraction patterns, and that are treated
 separately in the destination choice model.
+
+## New Scenarios
+For scenarios that test changes in socioeconomic or land use data, analysts must
+take care when adjusting these values. The following fields should not be
+modified: `N`, `Z`, `COUNTY`, `ACRES`, `ID`.
+
+The other fields in this table are codependent; if an analyst increases the
+population she also must increase the number of households, workers, and
+vehicles. Otherwise, the analyst will be adding people who are non-working and
+auto-insufficient, which may not have been the intent of the scenario. Scenarios
+where the auto sufficiency changes are possible by altering the ratio of
+households and people to vehicles.
+
+*Zones that have zero population must also have zero households, workers, and
+*vehicles. Otherwise the model may crash with divide by zero errors.*
+
+Similarly, the `EMP` column must represent the sum of the employment
+sub-categories, and `EMP_NOSG` the sum of the sub-categories without the `SG_*`
+categories. Otherwise, there may be inconsistencies in multiple sub-models.

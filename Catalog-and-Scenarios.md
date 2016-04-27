@@ -1,6 +1,5 @@
 The RVTPO model uses CUBE's catalog, scenario, and application managers to handle model inputs and outputs.
 
->from this i get how to set up a scenario to run, but nothing about which files can be changed and what within those files can be changed. i think we need a section that talks about changes to land use data, highway network, and transit network. For example, to run a land use scenario change edit this file and these fields. To run a highway change, edit this file and these fields. Make sense?
 
 ## Setting up Scenarios
 The scenario manager, in the image below, shows all of the scenarios that are included in the local Cube `Base/` folder. The RVTPO model distribution includes two scenarios:
@@ -22,6 +21,22 @@ To create a new scenario,
   4. Populate the model inputs directory, at `Base/{Scenario}/Input/`. Cube will create the `Base/{Scenario}` folder, but leaves it to the analyst to collect and set up the proper inputs.
   
 To run the scenario, push `Run` on the scenario tab, and follow the dialogs.
+
+### Scenario files
+
+The files that will likely be changed in scenarios are in the scenario-level
+`Input` folder. These files are (with links to the relevant documentation) as
+follows:
+
+  - `Input/hwy.net` [Highway network](Networks)
+  - `Input/se.dbf` Zonal [socioeconomic data](SE_data)
+  - `Input/EXTERNALTRIPS.DBF` [External trip volumes](External-CV)
+  - `Input/TROUTE.LIN` [Transit line file](Networks)
+
+Creating a scenario for a basic highway project will likely only require a
+change to `hwy.net`. Changing socioeconomic futures may require adjusting both
+`se.dbf` *and* `EXTERNALTRIPS.DBF` if more travel from outside the region is
+anticipated. Again, documentation on editing these files lies in the inputs documentation.
 
 ## Catalog
 

@@ -1,5 +1,3 @@
-> I think we need to be more clear on what values need to be coded for a new scenario, both for highways and transit
-
 ## Highway Networks
 
 The RVTPO highway network is a Cube `.net` file. There are two versions of this
@@ -49,6 +47,7 @@ A few notes on the fields:
 
   - `ID` is the linkid on the original shapefile VDOT provided as a starting point. Links that have been added to the network may not have this field, as Cube treats the `A:B` combination as its only unique link key.
   - `DISTANCE`. When a user draws a new link, Cube automatically calculates the `LENGTH` field. But as many links are longer than their straight-line distances, calculations in the rvtpo model instead use the `DISTANCE` field that should be set manually if it is different from `LENGTH`
+  - `DIR` is available to reverse one-way links that are drawn in the wrong direction. It is preferred to reverse these links or to draw them in the correct location.
   
 The values of `FACTYPE` are described in the table below:
 
@@ -66,6 +65,23 @@ The values of `FACTYPE` are described in the table below:
 |      10|Low-speed Ramp               |
 |      11|Centroid Connector           |
 |      12|External Station Connector   |
+
+### Coding Scenarios
+The following attributes should not be changed because they are constructed by
+Cube: `A`, `B`, `LENGTH`. The `AAWDT`, `TMS_ID`, and `SCREENLN` fields are only used for model
+validation. `TUNNEL` and `BRIDGE` are purely informational, and do not affect
+any model results.
+
+Other fields in the input network may be changed as necessary to represent the
+scenario under study. Fields that affect the link capacity are `FACTYPE`,
+`LANES`, and `POST_SPD`. These same fields affect the free-flow travel time,
+plus `LENGTH` or `DISTANCE` (the longer of the two is used). The `*_PHB` fields
+will prohibit certain vehicle types from using that link.
+
+New links will require the analyst to alter each of the network fields;
+documentation on drawing new links is available in the CUBE application manager.
+It is often easier to copy and paste an existing link with similar attributes
+than to draw an entirely new one.
 
 
 ## Transit Networks
@@ -90,3 +106,10 @@ LINE NAME="11", ONEWAY=T, HEADWAY[1]=30, HEADWAY[2]=60, MODE=21,
      -3685, -3696, 3700, 3701, 5693, 3509, -3521, -3531, 3538,
      ...
 ```  
+
+### Coding Scenarios
+Documentation on editing transit line layers is available in the Cube application help. To edit a transit network for a new scenario:
+
+  - Move a starting `.LIN` file into the scenario `Input/` directory, and rename it to `TROUTE.LIN`
+  - Make the edits to `TROUTE.LIN` using a text editor or the Cube transit layer editing tools.
+  - The edits can involve alignment changes, peak or off-peak headways, or changes to the transit mode.
