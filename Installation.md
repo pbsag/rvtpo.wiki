@@ -10,12 +10,12 @@ The model was developed on the following platform, and has not been tested on ot
 ## Retrieving the Model Files
 The RVTPO model files are distributed and improved using [GitHub](https://training.github.com/classes/introduction/).
 
-> add discussion of private repo
-
 GitHub has two types of repositories: public and private. Code on public
 repositories may be downloaded by anyone, and any GitHub user can file issues or
 follow discussions related to the model software. Code in private repositories
 is only accessible by specific GitHub members who have been given access.
+At this point the RVTPO model is stored in a private repository. To access the
+model code and files, contact [Xin Wang](mailto://xin.wang@vdot.virginia.gov).
 
 There are two methods of retrieving the RVTPO model files:
 
@@ -31,9 +31,8 @@ There are two methods of retrieving the RVTPO model files:
   git clone https://github.com/pbsag/rvtpo
   ```
 
-  You may be prompted for your GitHub user name and password if the repository
-  is private.
-> I think you should say you will be prompted since the repository is private
+  Because the repository is currently private, you may be prompted for your
+  GitHub user name and password.
 
 ## Opening the Model
 The top-level model directory is shown below.
@@ -56,7 +55,7 @@ open the catalog by navigating to it from the CUBE open file dialog.
 
 When you open the model catalog in Cube for the first time, Cube will invite
 you to update the paths in the model source files. This is not a problem, but
-can be avoided by installing the model to `C:\projects\roanaoke\`, which
+can be avoided by installing the model to `C:\projects\roanoke\`, which
 matches the path used in development.
 
 ### git-lfs

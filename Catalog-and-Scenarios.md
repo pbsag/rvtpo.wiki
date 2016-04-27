@@ -36,7 +36,8 @@ follows:
 Creating a scenario for a basic highway project will likely only require a
 change to `hwy.net`. Changing socioeconomic futures may require adjusting both
 `se.dbf` *and* `EXTERNALTRIPS.DBF` if more travel from outside the region is
-anticipated. Again, documentation on editing these files lies in the inputs documentation.
+anticipated. Again, documentation on editing these files lies in the inputs
+documentation.
 
 ## Catalog
 

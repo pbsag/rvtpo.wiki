@@ -1,5 +1,3 @@
-> here also we need to be clear about the variables that are allowed to change for any given scenario
-
 
 The RVTPO model uses socioeconomic tables defined by the MPO. The starting
 variables are shown in the table below.
@@ -38,7 +36,7 @@ Special generators are regional malls, colleges, and other types of destinations
 that likely have special trip attraction patterns, and that are treated
 separately in the destination choice model.
 
-## New Scenarios
+### Coding scenarios
 For scenarios that test changes in socioeconomic or land use data, analysts must
 take care when adjusting these values. The following fields should not be
 modified: `N`, `Z`, `COUNTY`, `ACRES`, `ID`.
