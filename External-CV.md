@@ -8,7 +8,7 @@
   - `EXTERNALTRIPS.DBF` External station volumes.
   - `EE_Seed.MAT` Seed matrix for EE trips.
   - `se.dbf` Socioeconomic file for the scenario
-  - `Output\IMPED11.MAT` Free-flow travel time and distance skims.
+  - `Output/IMPED11.MAT` Free-flow travel time and distance skims.
 
 **Parameters**
 
@@ -17,6 +17,7 @@
   - `Output/NHBNR_PA_{year}.DBF` Non-home-based, non-resident productions and attractions.
   - `Output/IEEI_{year}_{period}.MAT` Internal-External trip matrix by period.
   - `Output/EE_{year}_{period}.MAT` External-External trip matrix by period.
+  - `Output/Hwyskim.mat` Free-flow travel time and distance skims (cleaned)
 
 ### Coding scenarios
 The total volume of external trips is determined by two numbers in the
@@ -36,7 +37,12 @@ input file.
 
 
 ### Internal-External Trips
-Internal-external trips produced at the external stations are "attracted" to zones in the model region according to the coefficients given in the table below, which are hard-coded into the [`EE_TripGen.s`](https://github.com/pbsag/rvtpo/blob/master/CUBE/EE_TripGen.S) script. These trips are distributed via a gravity model, coded in [`EE_TripDistribution.s`](https://github.com/pbsag/rvtpo/blob/master/CUBE/EE_TripDistribution.S).
+Internal-external trips produced at the external stations are "attracted" to
+zones in the model region according to the coefficients given in the table
+below, which are hard-coded into the
+[`EE_TripGen.s`](https://github.com/pbsag/rvtpo/blob/master/CUBE/EE_TripGen.S)
+script. These trips are distributed via a gravity model, coded in
+[`EE_TripDistribution.s`](https://github.com/pbsag/rvtpo/blob/master/CUBE/EE_TripDistribution.S).
 
 | Variable                   | Coefficient       |
 |----------------------------|-------------------|
@@ -50,3 +56,20 @@ Internal-external trips produced at the external stations are "attracted" to zon
 ## Commercial Vehicles
 
 ![Commercial Vehicle Application](images/io_cv.png)
+
+**Inputs**
+
+  - `Input/se.dbf` Socioeconomic file for the scenario
+  - `Output/Hwyskim.mat` Free-flow travel time and distance skims (cleaned)
+
+**Parameters**
+
+  - [`Params/CVRates.csv`](https://github.com/pbsag/rvtpo/blob/master/Params/CVRates.csv) Commercial vehicle trip rates.
+
+**Outputs**
+
+  - `Output/CV_{year}_{period}.MAT` Origin-destination matrix by period.
+
+The CV module produces and attracts trips for trucks and commercial vehicles
+based on the CV trip rates. These trips are then distributed via a gravity
+model. 
