@@ -18,7 +18,15 @@
   - `Output/IEEI_{year}_{period}.MAT` Internal-External trip matrix by period.
   - `Output/EE_{year}_{period}.MAT` External-External trip matrix by period.
 
-The total volume of external trips is determined by two numbers in the `EXTERNALTRIPS.DBF` input table. The `EXTTOTAL` field is the count supplied by VDOT, which is multiplied by the `AADT_FAC` field in future years. That is, to adjust the total number of external stations, an analyst adjusts the `AADT_FAC` column. The split between EE and IEEI trips is based on data in the base year and does not require editing.
+### Coding scenarios
+The total volume of external trips is determined by two numbers in the
+`EXTERNALTRIPS.DBF` input table. The `EXTTOTAL` field is the count supplied by
+VDOT, which is multiplied by the `AADT_FAC` field to get the total volume. That
+is, to adjust the total volume using an external station an analyst adjusts the
+`AADT_FAC` column.
+
+To change the balance between EE and IEEI trips using an external station,
+adjust the ratio between these fields.
 
 ### External-External Trips
 The EE model takes the volume of EE trips allotted by the `EXTERNALTRIPS.DBF`
