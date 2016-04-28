@@ -34,7 +34,10 @@ The second section gives detail on the individual sub-modules:
   - [Feedback Loop](Feedback)
   - [Transit paths and assignment](Transit)
 
-
+### Model Fact
+Last update: May 2016
+Base year: 2012
+Forecast year:2040
 
 
 ### Print version of this guide
