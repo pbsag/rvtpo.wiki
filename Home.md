@@ -41,3 +41,7 @@ The second section gives detail on the individual sub-modules:
 This wiki website serves as the model user's guide. Users can download a PDF of
 the contents from the footer at the bottom of every page, but it is possible
 that the PDF may lag somewhat behind the contents of the wiki.
+
+### Model Support
+The support for the Roanoke Travel Demand Model is provided by VDOT and the staff of the Roanoke Valley-Alleghany Regional Commission. Contact information is available through the [VDOT travel demand modeling website](http://www.virginiadot.org/projects/vtm/roanoke.asp).
+Before seeking support, please familiarize yourself with this User Wiki, and the model’s Technical Documentation.  
