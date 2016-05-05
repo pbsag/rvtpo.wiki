@@ -4,7 +4,7 @@ The RVTPO highway network is a Cube `.net` file. There are two versions of this
 file, for the two scenarios delivered with the model.
 
   - [`Base/Input/highway.net`](https://github.com/pbsag/rvtpo/blob/master/base/input/highway.net) is the highway network in 2012.
-  - [`Base/EC_2040/Input/highway.net`](https://github.com/pbsag/rvtpo/blob/master/base/inputs/EC_2040/highway.net) is the existing plus committed highway network from the 2035 long-range plan, adjusted based in input from RVTPO and VDOT staff. These projects are listed in the table below.
+  - [`Base/EC_2040/Input/highway.net`](https://github.com/pbsag/rvtpo/blob/master/base/inputs/EC_2040/highway.net) is the existing plus committed highway network from the 2035 long-range plan, adjusted based on input from RVTPO and VDOT staff. These projects are listed in the table below.
 
 
 | Project                                            | Change in Model                                                                            |
@@ -99,7 +99,7 @@ Each transit line file is a text file where each route has the following attribu
   - `ONEWAY` Whether the route is oneway (`T` means one way). Because RVTPO runs its buses in paired route numbers, all routes are one-way.
   - `HEADWAY[1]` Peak period headway in minutes.
   - `HEADWAY[2]` Off-Peak period headway in minutes.
-  - `MODE` The mode of the service. Buses are `21`, premium service is `22`. See the [Mode Choice](Mode-Choice) module guide for details.
+  - `MODE` The mode of the service. Buses are `21`, Starline trolley is `22`, and . See the [Mode Choice](Mode-Choice) and [Transit](Transit) module guides for details.
 ```
 LINE NAME="11", ONEWAY=T, HEADWAY[1]=30, HEADWAY[2]=60, MODE=21,
      OPERATOR=1, N=3746, -3668, 3590, 3587, -3592, 3637, 3652,

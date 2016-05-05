@@ -15,7 +15,7 @@ The RVTPO contains a nested logit choice model for trips to choose the most like
   
 **Parameters**
 
-  - [`Params/mc/`](https://github.com/pbsag/rvtpo/blob/master/Params/mc) Area type index parameters.
+  - [`Params/mc/`](https://github.com/pbsag/rvtpo/blob/master/Params/mc) calibrated and asserted mode choice coefficients.
 
 **Outputs**
 
