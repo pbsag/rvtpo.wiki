@@ -4,7 +4,7 @@
 The Transit network module builds cost skims based on the highway and transit networks,
 transit fares, wait times, and walk access.
 
-![[Transit network module.]]
+![[Transit network module.]](images/transit_skims.png)
 
 **Inputs**
 
@@ -113,7 +113,5 @@ skim matrices contain the following measures:
 
 ## Transit Assignment
 
-
-Walk access connectors
 
 Skims by period
