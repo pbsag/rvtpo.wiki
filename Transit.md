@@ -26,6 +26,8 @@ These same files exist for peak and off-peak periods.
   - `Output/*_TransitWalk.NET` Network with walk access links to transit stops.
   - `Output/*_TSKIMBus.MAT` Bus mode skim matrix.
   - `Output/*_TSKIMPrem.MAT` Premium mode skim matrix.
+  - `Output/*_TPATHBus.MAT` Bus shortest path.
+  - `Output/*_TPATHPrem.MAT` Premium shortest path.
 
 
 ### Transit speeds
@@ -112,6 +114,22 @@ skim matrices contain the following measures:
 
 
 ## Transit Assignment
+The [transit assignment module](https://github.com/pbsag/rvtpo/blob/master/CUBE/Transit_Assignment_PK.S)
+loads the transit trips from the mode choice model onto individual shortest-path
+services in the transit network.
 
+![Transit Assignment module.](images/transit_assignment.png)
 
-Skims by period
+**Inputs**
+
+These same files exist for peak and off-peak periods.
+
+  - `Output/*_TransitWalk.NET` Network with walk access links to transit stops.
+  - `Output/*_TPATHBus.MAT` Bus shortest path.
+  - `Output/*_TPATHPrem.MAT` Premium shortest path.
+  - `Output/*_Transit.mat` Period transit trips as determined by the [mode choice](Mode-Choice) module.
+  
+**Outputs**
+
+  - `Output/Trn_*.NET` Loaded transit network
+  - `Output/Trn_*.dbf` Transit volumes by route and node.
