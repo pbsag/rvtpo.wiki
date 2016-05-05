@@ -4,7 +4,7 @@
 The Transit network module builds cost skims based on the highway and transit networks,
 transit fares, wait times, and walk access.
 
-![[Transit network module.]](images/transit_skims.png)
+![Transit network module.](images/transit_skims.png)
 
 **Inputs**
 
