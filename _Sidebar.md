@@ -1,6 +1,8 @@
 # User's Guide
   - [Home](Home)
 
+## [Quick Start](Quick-Start)
+
 ## 1 Model Use
   - [Setup and Organization](Installation)
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
