@@ -9,7 +9,7 @@ The scenario manager, in the image below, shows all of the scenarios that are in
 
 ![Scenario Manager](images/scenario.png)
 
-To change scenarios, simply double-click on the scenario's name in this manager. This will update the catalog and application manager to point at this scenario's input and output folders.
+To change scenarios, simply single-click on the scenario's name in this manager. This will update the catalog and application manager to point at this scenario's input and output folders.
 
 To create a new scenario,
 
@@ -25,8 +25,8 @@ To run the scenario, push `Run` on the scenario tab, and follow the dialogs.
 ### Scenario files
 
 The files that will likely be changed in scenarios are in the scenario-level
-`Input` folder. These files are (with links to the relevant documentation) as
-follows:
+`Input` folder. These files are as
+follows (with links to the relevant documentation):
 
   - `Input/hwy.net` [Highway network](Networks)
   - `Input/se.dbf` Zonal [socioeconomic data](SE_data)
