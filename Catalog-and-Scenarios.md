@@ -31,7 +31,7 @@ follows (with links to the relevant documentation):
   - `Input/hwy.net` [Highway network](Networks)
   - `Input/se.dbf` Zonal [socioeconomic data](SE_data)
   - `Input/EXTERNALTRIPS.DBF` [External trip volumes](External-CV)
-  - `Input/TROUTE.LIN` [Transit line file](Networks)
+  - `Input/TROUTE.LIN` [Transit line file](Transit-Networks)
 
 Creating a scenario for a basic highway project will likely only require a
 change to `hwy.net`. Changing socioeconomic futures may require adjusting both

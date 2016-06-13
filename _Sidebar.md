@@ -22,7 +22,8 @@
   - [Transit](Transit)
   
 ### Inputs
-  - [Highway and Transit Networks](Networks)
+  - [Highway Networks](Highway-Networks)
+  - [Transit Networks](Transit-Networks)
   - [Socioeconomic Data](SE_data)
   - [External Trips](External-CV)
 

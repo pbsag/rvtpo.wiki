@@ -72,7 +72,7 @@ capacity methodology, adapted for planning purposes. Details on the methodology
 are available in the [package manual](includes/hcmr-manual.pdf).
 
 The package [calculates](https://github.com/pbsag/rvtpo/blob/master/R/calculate_capacities.R) free-flow speed and capacity at level of service D and E
-based on the [link attributes](Networks):
+based on the [link attributes](Highway-Networks):
 
   - `FACTYPE`: facility type
   - `LANES`: number of one-way lanes

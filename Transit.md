@@ -9,7 +9,7 @@ transit fares, wait times, and walk access.
 **Inputs**
 
   - `Output/RVTPOBase{year}{alternative}.dbf` Base highway network output from [the network setup](Network-Setup) module, with area types and capacities.
-  - [`Input/TROUTE.LIN`](https://github.com/pbsag/rvtpo/blob/master/Base/Input/TROUTE.LIN) Input transit line layer (see [the transit network page](https://github.com/pbsag/rvtpo/wiki/Networks#transit-networks) for details on editing this file).
+  - [`Input/TROUTE.LIN`](https://github.com/pbsag/rvtpo/blob/master/Base/Input/TROUTE.LIN) Input transit line layer (see [the transit network page](https://github.com/pbsag/rvtpo/wiki/Transit-Networks) for details on editing this file).
   
 **Parameters**
 
