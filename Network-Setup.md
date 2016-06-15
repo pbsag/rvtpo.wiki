@@ -1,6 +1,6 @@
 The first step in the RVTPO model is a network setup step, which accomplishes a number of tasks.
 
-![Network setup application](images/io_network.png)
+![Network setup application](C:\projects\Roanoke_workingDir\io_network.png)
 
 **Inputs**
 
