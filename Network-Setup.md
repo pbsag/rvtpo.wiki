@@ -1,6 +1,6 @@
 The first step in the RVTPO model is a network setup step, which accomplishes a number of tasks.
 
-![Network setup application](images\io_network.png)
+![Network setup application](images/io_network.png)
 
 **Inputs**
 
@@ -24,7 +24,7 @@ The scenario specific network is extract from the Master Network. There are two 
   1. <attribute> _C - A Non-zero value represents an current attribute of the link. If this is left blank then it is not an existing link.
   2. <attribute>_{year} - A non-zero value represents the future year attribute for the link. The above "_C" value is overwritten by "Year" specific value. 
 
-Network attribute F{year}_EXCL is a bianry switch to update the current attributes with future year attributes.
+Network attribute F{year}_EXCL is a binary switch to update the current attributes with future year attributes.
 
 ## Area Type
 The RVTPO model classifies zones and neighboring links by area type to use in [link capacity calculations](Network-Setup#link-capacity-calculations).
