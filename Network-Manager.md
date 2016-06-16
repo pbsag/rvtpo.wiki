@@ -28,8 +28,8 @@ The first two attributes F{year}_EXCL act as binary switches to use _{year} valu
   - ![2040 exclusive links](images/MasterNetwork_2040_ExclusiveLinks.png) shows 2040 exclusive links in the `MasterNetwork/Master_highway.net`   
 
 ##Extract Scenario Network 
-The extraction is handled as a part of Network setup routine and needs no user modification to the script. This is done in two stages
-  1. Add existing links
+The extraction is handled as a part of Network setup routine and needs no user modification to the script. This is done in three stages:
+- Add existing links
 
 	`IF(DIST_C > 0)
 	  DISTANCE = DIST_C
@@ -37,8 +37,9 @@ The extraction is handled as a part of Network setup routine and needs no user m
 	  LANES = LANES_C
 	  POST_SPD = SPD_C
 	ENDIF`
-	
- 2. Add new or year/scenario specific links
+
+- Add new or year/scenario specific links
+
 	`IF(F{year}_EXCL = 1)
 	  DISTANCE = DIST_{year}
 	  FACTYPE = FT_{year}
@@ -46,6 +47,7 @@ The extraction is handled as a part of Network setup routine and needs no user m
 	  POST_SPD = SPD_{year}
 	ENDIF`
 
- 3. Deletes other scenario links with no distance values
-  `IF (DISTANCE =0) DELETE`
+- Deletes other scenario links with no distance values
+ 
+ `IF (DISTANCE =0) DELETE`
 
