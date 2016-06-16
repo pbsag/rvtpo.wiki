@@ -1,5 +1,5 @@
 ## RVTPO Reports
-The RVPTO reports are generated using standard CUBE reports. The report templates are added to Data Pane under Reports.
+The RVPTO reports are generated using standard CUBE reports. The report templates are added to Data pane under Reports.
 
 ![Report templates](images/reports.png)
 
