@@ -6,6 +6,8 @@ The first step in the RVTPO model is a network setup step, which accomplishes a 
 
   - `MasterNetwork/Master_highway.net` Starting highway network for the scenario.
   - `Input/se.dbf` Socioeconomic file for the scenario
+
+Refer to [Network Manager](Network-Manager.md) for details on `MasterNetwork/Master_highway.net`
   
 **Parameters**
 
