@@ -1,9 +1,41 @@
 The RVTPO highway network is a Cube `.net` file. There are two versions of this
 file, for the two scenarios delivered with the model.
 
-  - [`Base/Input/highway.net`](https://github.com/pbsag/rvtpo/blob/master/base/input/highway.net) is the highway network in 2012.
-  - [`Base/EC_2040/Input/highway.net`](https://github.com/pbsag/rvtpo/blob/master/base/inputs/EC_2040/highway.net) is the existing plus committed highway network from the 2035 long-range plan, adjusted based on input from RVTPO and VDOT staff. These projects are listed in the table below.
+## Master Network
+The RVTPO model network for all scenarios are coded in one Master Network file
+`MasterNetwork/Master_highway.net`.  The master network contains information for
+all scenario links. The current (existing) link attributes are coded in field
+suffixed with `_C`. The future year values are specified in fields suffixed with
+respective year `_year`.   The first two attributes `F{year}_EXCL` act as binary
+switches to use `_{year}` values in place of `_C` attributes. 
 
+| Field Name | Description
+|------------|-------------------------|
+| F2040_EXCL | 2040 Only Link          |
+| F2012_EXCL | 2012 Only Link          |
+| DIST_C     | Existing Distance       |
+| DIST_2012  | 2012 Distance           |
+| DIST_2040  | 2040 Distance           |
+| FT_C       | Existing Facility Type  |
+| FT_2012    | 2012 Facility Type      |
+| FT_2040    | 2040 Facility Type      |
+| LANES_C    | Existing Facility Type  |
+| LANES_2012 | 2012 Facility Type      |
+| LANES_2040 | 2040 Facility Type      |
+| SPD_C      | Existing Speed          |
+| SPD_2012   | 2012 Speed              |
+| SPD_2040   | 2040 Speed              |
+
+
+**Coding 2040 Network**
+  - The first step is to add a new link feature using CUBE link editing tool. 
+  - Set `F2040_EXCL` attribute to 1. This implies the link values need to be updated for 2040
+  - Specify values in DIST_2040, FT_2040, LANES_2040 and SPD_2040
+  - ![2040 exclusive links](images/MasterNetwork_2040_ExclusiveLinks.png) shows 2040 exclusive links in the `MasterNetwork/Master_highway.net`   
+  
+ The 2040 network included in the model is the existing plus committed highway
+ network from the 2035 long-range plan, adjusted based on input from RVTPO and
+ VDOT staff. The included projects are listed in the table below.  
 
 | Project                                            | Change in Model                                                                            |
 |----------------------------------------------------|--------------------------------------------------------------------------------------------|
@@ -17,6 +49,7 @@ file, for the two scenarios delivered with the model.
 | Route 460 near Salem - widen to 3 lanes with curbs & sidewalks   | Change from type 5 to type 4                                                    |                              
 
 
+
 ### Network Fields
 The fields in the network are shown in the table below.
 
@@ -27,11 +60,20 @@ The fields in the network are shown in the table below.
 |`ID`       |Link ID (see note below)                                                  |
 |`LENGTH`   |Link distance in miles, as measured by CUBE                               |
 |`DIR`      |Directional key, should be `0`                                            |
-|`DISTANCE` |Link distance in miles, if different from measured `LENGTH`               |
-|`FACTYPE`  |Facility type (see table below)                                           |
-|`LANES`    |Number of one-directional lanes.                                          |
-|`POST_SPD` |Posted speed limit                                                        |
-|`RTE_NAME` |Route name                                                                |
+| F2040_EXCL | 2040 Only Link          |
+| F2012_EXCL | 2012 Only Link          |
+| DIST_C     | Existing Distance       |
+| DIST_2012  | 2012 Distance           |
+| DIST_2040  | 2040 Distance           |
+| FT_C       | Existing Facility Type  |
+| FT_2012    | 2012 Facility Type      |
+| FT_2040    | 2040 Facility Type      |
+| LANES_C    | Existing Facility Type  |
+| LANES_2012 | 2012 Facility Type      |
+| LANES_2040 | 2040 Facility Type      |
+| SPD_C      | Existing Speed          |
+| SPD_2012   | 2012 Speed              |
+| SPD_2040   | 2040 Speed              |
 |`AAWDT`    |2012 VDOT count volume                                                    |
 |`TMS_ID`   |Count location ID                                                         |
 |`SCREENLN` |Screenline identifier                                                     |
@@ -44,10 +86,10 @@ The fields in the network are shown in the table below.
 A few notes on the fields:
 
   - `ID` is the linkid on the original shapefile VDOT provided as a starting point. Links that have been added to the network may not have this field, as Cube treats the `A:B` combination as its only unique link key.
-  - `DISTANCE`. When a user draws a new link, Cube automatically calculates the `LENGTH` field. But as many links are longer than their straight-line distances, calculations in the rvtpo model instead use the `DISTANCE` field that should be set manually if it is different from `LENGTH`
+  - `DIST_{year}`. When a user draws a new link, Cube automatically calculates the `LENGTH` field. But as many links are longer than their straight-line distances, calculations in the rvtpo model instead use the `DISTANCE` field that should be set manually if it is different from `LENGTH`
   - `DIR` is available to reverse one-way links that are drawn in the wrong direction. It is preferred to reverse these links or to draw them in the correct location.
   
-The values of `FACTYPE` are described in the table below:
+The possible values of `FACTYPE` are described in the table below:
 
 | FACTYPE|Name                         |
 |-------:|:----------------------------|

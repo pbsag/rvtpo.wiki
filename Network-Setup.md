@@ -21,12 +21,9 @@ Refer to [Network Manager](Network-Manager) for details on `MasterNetwork/Master
 
 > The names of output files are partially dependent on the catalog keys.
 
-## Extract Scenario Network
-The scenario specific network is extract from the Master Network. There are two sets of network attributes:
-  1. <attribute> _C - A Non-zero value represents an current attribute of the link. If this is left blank then it is not an existing link.
-  2. <attribute>_{year} - A non-zero value represents the future year attribute for the link. The above "_C" value is overwritten by "Year" specific value. 
-
-Network attribute F{year}_EXCL is a binary switch to update the current attributes with future year attributes.
+## Extract Scenario Network 
+The extraction is handled as a part of the network setup and needs no user
+modification to the [script](https://github.com/pbsag/rvtpo/blob/master/CUBE/Extract_Scenario_Network.S). Details on coding the master network are available in the [highway inputs documentation](Highway-Networks). 
 
 ## Area Type
 The RVTPO model classifies zones and neighboring links by area type to use in [link capacity calculations](Network-Setup#link-capacity-calculations).
