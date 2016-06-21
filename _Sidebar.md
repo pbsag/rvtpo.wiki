@@ -8,7 +8,7 @@
   - [Catalog and Scenario Manager](Catalog-and-Scenarios)
   - [R Modules](R-Modules)
   - [Building the User's Guide Document](Building-Users-Guide)
-  
+
 ### Inputs
   - [Highway Networks](Highway-Networks)
   - [Transit Networks](Transit-Networks)
@@ -16,14 +16,14 @@
   - [External Trips](External-CV)
 
 ### Outputs
-  - [Daily Highway Networks]
-  - [Period Highway Networks]
+  - [Daily Highway Networks](Daily-Highway-Networks)
+  - [Period Highway Networks](Period-Highway-Networks)
   - [Transit Route Loadings]
 
 ### Reports
   - [Performance Measures](Performance-Measures)
   - [LOS Maps]
-  
+
 ## 2 Model Details
   - [Network Setup](Network-Setup)
   - [Trip Production](Trip-Production)
@@ -34,4 +34,3 @@
   - [Highway Assignment](Highway Assignment)
   - [Feedback Loop](Feedback)
   - [Transit](Transit)
-  
