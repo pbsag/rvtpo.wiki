@@ -13,7 +13,7 @@ transit fares, wait times, and walk access.
   
 **Parameters**
 
-  - [`Params/transit/TRANSPD.dbf`](https://github.com/pbsag/rvtpo/blob/master/Params/transit/TRATRANSPD.dbf) Transit speed values.  
+  - [`Params/transit/TRANSPD.dbf`](https://github.com/pbsag/rvtpo/blob/master/Params/transit/TRANSPD.dbf) Transit speed values.  
   - [`Params/transit/TSYSD.PTS`](https://github.com/pbsag/rvtpo/blob/master/Params/transit/TSYSD.PTS) Mode, operator, and wait time definitions.
   - [`Params/transit/TFARES.FAR`](https://github.com/pbsag/rvtpo/blob/master/Params/transit/TFARES.FAR) Transit fare system.
   - [`Params/transit/WalkBus.FAC`](https://github.com/pbsag/rvtpo/blob/master/Params/transit/WalkBus.FAC) Factors for walk to bus paths.
