@@ -11,21 +11,29 @@ switches to use `_{year}` values in place of `_C` attributes.
 
 | Field Name | Description
 |------------|-------------------------|
-| F2040_EXCL | 2040 Only Link          |
-| F2012_EXCL | 2012 Only Link          |
+| F2040_EXCL_{PROJECT} | 2040 Only Link          |
+| F2012_EXCL_{PROJECT} | 2012 Only Link          |
 | DIST_C     | Existing Distance       |
-| DIST_2012  | 2012 Distance           |
-| DIST_2040  | 2040 Distance           |
+| DIST_2012_{PROJECT}  | 2012 Distance           |
+| DIST_2040_{PROJECT}  | 2040 Distance           |
 | FT_C       | Existing Facility Type  |
-| FT_2012    | 2012 Facility Type      |
-| FT_2040    | 2040 Facility Type      |
+| FT_2012_{PROJECT}    | 2012 Facility Type      |
+| FT_2040_{PROJECT}    | 2040 Facility Type      |
 | LANES_C    | Existing Facility Type  |
-| LANES_2012 | 2012 Facility Type      |
-| LANES_2040 | 2040 Facility Type      |
+| LANES_2012_{PROJECT} | 2012 Facility Type      |
+| LANES_2040_{PROJECT} | 2040 Facility Type      |
 | SPD_C      | Existing Speed          |
-| SPD_2012   | 2012 Speed              |
-| SPD_2040   | 2040 Speed              |
+| SPD_2012_{PROJECT}   | 2012 Speed              |
+| SPD_2040_{PROJECT}   | 2040 Speed              |
+| VDOT_CAP_{PROJECT}   | VDOT link specific capacity              |
 
+**VDOT Capacity**
+Capacities are computed via HCMR package where highway capacity manual formulas are computed for each link and are appended to the network as CAPE. However VDOT insists to have override feature to use a different capacity for any given link. The VDOT link capacity is coded "VDOT_CAP_{project}" attribute in the master network and is extracted by net manager as "VDOT_CAP" for sceanrio specific network. If the attribute “VDOT_CAP” carries a non-zero value then it is used in place of hcmr computed capacity
+
+The following three capacities computed during a model run:
+HCMR_CAP = original hwy capacity based on HCMR
+VDOT_CAP = VDOT capacity to replace HCMR_CAP
+CAPE = capacity per hour (from above two).
 
 **Coding 2040 Network**
   - The first step is to add a new link feature using CUBE link editing tool. 
@@ -33,6 +41,7 @@ switches to use `_{year}` values in place of `_C` attributes.
   - Specify values in DIST_2040, FT_2040, LANES_2040 and SPD_2040
   - ![2040 exclusive links](images/MasterNetwork_2040_ExclusiveLinks.png) shows 2040 exclusive links in the `MasterNetwork/Master_highway.net`   
   
+
  The 2040 network included in the model is the existing plus committed highway
  network from the 2035 long-range plan, adjusted based on input from RVTPO and
  VDOT staff. The included projects are listed in the table below.  
