@@ -73,9 +73,11 @@ The figure following gives the location of these zones.
 
 The RVTPO model calculates link capacities using an [R package](R-Modules) called `hcmr` that
 is installed with the model's R library. This package was funded by the North
-Carolina DOT and intends to represent the 2010 Highway Capacity Manual facility
-capacity methodology, adapted for planning purposes. Details on the methodology
 are available in the [package manual](includes/hcmr-manual.pdf).
+
+The hcmr source code is available for review in `R/hcmr_1.1.1.tar.gz`. Modifying the 
+hcmr code is not supported, but is possible by editing the source code and reinstalling the edited code 
+in the R distribution. For details on installing R packages, see this [thread](http://stackoverflow.com/questions/1474081/how-do-i-install-an-r-package-from-source).
 
 The package [calculates](https://github.com/pbsag/rvtpo/blob/master/R/calculate_capacities.R) free-flow speed and capacity at level of service D and E
 based on the [link attributes](Highway-Networks):
