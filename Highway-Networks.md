@@ -2,38 +2,62 @@ The RVTPO highway network is a Cube `.net` file. There are two versions of this
 file, for the two scenarios delivered with the model.
 
 ## Master Network
-The RVTPO model network for all scenarios are coded in one Master Network file
-`MasterNetwork/Master_highway.net`.  The master network contains information for
-all scenario links. The current (existing) link attributes are coded in field
-suffixed with `_C`. The future year values are specified in fields suffixed with
-respective year `_year`.   The first two attributes `F{year}_EXCL` act as binary
-switches to use `_{year}` values in place of `_C` attributes. 
+The RVTPO uses a master network to manage all scenarios
+`MasterNetwork/Master_highway.net`, and the user selects which projects to run with
+the scenario keys `Year` and `Project`. The current (existing) link attributes are coded in fields
+suffixed with `_C`; alternative scenarios are coded in fields suffixed by `_{NETALT}`.
 
 | Field Name | Description
 |------------|-------------------------|
-| F2040_EXCL_{PROJECT} | 2040 Only Link          |
-| F2012_EXCL_{PROJECT} | 2012 Only Link          |
-| DIST_C     | Existing Distance       |
-| DIST_2012_{PROJECT}  | 2012 Distance           |
-| DIST_2040_{PROJECT}  | 2040 Distance           |
-| FT_C       | Existing Facility Type  |
-| FT_2012_{PROJECT}    | 2012 Facility Type      |
-| FT_2040_{PROJECT}    | 2040 Facility Type      |
-| LANES_C    | Existing Facility Type  |
-| LANES_2012_{PROJECT} | 2012 Facility Type      |
-| LANES_2040_{PROJECT} | 2040 Facility Type      |
-| SPD_C      | Existing Speed          |
-| SPD_2012_{PROJECT}   | 2012 Speed              |
-| SPD_2040_{PROJECT}   | 2040 Speed              |
-| VDOT_CAP_{PROJECT}   | VDOT link specific capacity              |
+| DIST_C          | Existing Distance   |
+| DIST_{NETALT}   | Scenario Distance   |
+| FT_C          | Existing Facility Type   |
+| FT_{NETALT}   | Scenario Facility Type   |
+| LANES_C          | Existing Lanes  |
+| LANES_{NETALT}   | Scenario Lanes  |
+| SPD_C          | Existing Speed Limit  |
+| SPD_{NETALT}   | Scenario Speed Limit  |
+| ONLY_{NETALT}   | New link in scenario (does not exist in C)|
+| VDOTC_{NETALT}   | Scenario-specific override capacity to bypass HCM calculations   |
 
 **VDOT Capacity**
-Capacities are computed via HCMR package where highway capacity manual formulas are computed for each link and are appended to the network as CAPE. However VDOT insists to have override feature to use a different capacity for any given link. The VDOT link capacity is coded "VDOT_CAP_{project}" attribute in the master network and is extracted by net manager as "VDOT_CAP" for sceanrio specific network. If the attribute “VDOT_CAP” carries a non-zero value then it is used in place of hcmr computed capacity
+Capacities are computed via [the hcmr package](Netowrk-Setup) where highway
+capacity manual formulas are computed for each link and are appended to the
+network. However, VDOT insists to have override feature to use a
+different capacity for any given link. The VDOT link capacity is coded
+"VDOT_CAP" attribute in the master network and is extracted by net
+manager as "VDOT_{NETALT}" for scenario-specific network. If the attribute “VDOT_CAP”
+carries a non-zero value for that scenario then *the asserted value is used in place of the HCM-computed capacity.*
 
-The following three capacities computed during a model run:
-HCMR_CAP = original hwy capacity based on HCMR
-VDOT_CAP = VDOT capacity to replace HCMR_CAP
-CAPE = capacity per hour (from above two).
+The RVTPO calculates the following three capacities during a model run:
+
+  - `HCMR_CAP` original capacity based on HCM and the link attributes.
+  - `VDOT_CAP` = Asserted capacity, ignoring link attributes.
+  - `CAPE` = Level-of-service E capacity, which will be `HCMR_CAP` if no value for `VDOT_CAP` exists.
+
+
+### Coding Scenarios
+The following attributes should not be changed because they are constructed by
+Cube: `A`, `B`, `LENGTH`. The `AAWDT`, `TMS_ID`, and `SCREENLN` fields are
+only used for model validation. `TUNNEL` and `BRIDGE` are purely
+informational, and do not affect any model results.
+
+To add a scenario named `alternative` to the master network, 
+
+  - Create new fields `DIST_alternative`, `FT_alternative`, `LANES_alternative`, `SPD_alternative`, 
+  `ONLY_alternative`, and `VDOT_alternative`
+  
+
+Other fields in the input network may be changed as necessary to represent the
+scenario under study. Fields that affect the link capacity are `FACTYPE`,
+`LANES`, and `POST_SPD`. These same fields affect the free-flow travel time,
+plus `LENGTH` or `DISTANCE` (the longer of the two is used). The `*_PHB` fields
+will prohibit certain vehicle types from using that link.
+
+New links will require the analyst to alter each of the network fields;
+  documentation on drawing new links is available in the CUBE application manager.
+  It is often easier to copy and paste an existing link with similar attributes
+  than to draw an entirely new one.
 
 **Coding 2040 Network**
   - The first step is to add a new link feature using CUBE link editing tool. 
@@ -69,20 +93,21 @@ The fields in the network are shown in the table below.
 |`ID`       |Link ID (see note below)                                                  |
 |`LENGTH`   |Link distance in miles, as measured by CUBE                               |
 |`DIR`      |Directional key, should be `0`                                            |
-| F2040_EXCL | 2040 Only Link          |
-| F2012_EXCL | 2012 Only Link          |
 | DIST_C     | Existing Distance       |
-| DIST_2012  | 2012 Distance           |
-| DIST_2040  | 2040 Distance           |
+| DIST_BASE  | 2012 Distance           |
+| DIST_EC2040  | 2040 Distance           |
 | FT_C       | Existing Facility Type  |
-| FT_2012    | 2012 Facility Type      |
-| FT_2040    | 2040 Facility Type      |
+| FT_BASE    | 2012 Facility Type      |
+| FT_EC2040    | 2040 Facility Type      |
 | LANES_C    | Existing Facility Type  |
-| LANES_2012 | 2012 Facility Type      |
-| LANES_2040 | 2040 Facility Type      |
+| LANES_BASE | 2012 Facility Type      |
+| LANES_EC2040 | 2040 Facility Type      |
 | SPD_C      | Existing Speed          |
-| SPD_2012   | 2012 Speed              |
-| SPD_2040   | 2040 Speed              |
+| SPD_BASE   | 2012 Speed              |
+| SPD_EC2040   | 2040 Speed              |
+| ONLY_EC2040| Link only exists in EC2040         |
+| ONLY_BASE  | Link only exists in Base |
+| VDOT_CAP_{PROJECT}   | VDOT link specific capacity              |
 |`AAWDT`    |2012 VDOT count volume                                                    |
 |`TMS_ID`   |Count location ID                                                         |
 |`SCREENLN` |Screenline identifier                                                     |
@@ -96,7 +121,7 @@ A few notes on the fields:
 
   - `ID` is the linkid on the original shapefile VDOT provided as a starting point. Links that have been added to the network may not have this field, as Cube treats the `A:B` combination as its only unique link key.
   - `DIST_{year}`. When a user draws a new link, Cube automatically calculates the `LENGTH` field. But as many links are longer than their straight-line distances, calculations in the rvtpo model instead use the `DISTANCE` field that should be set manually if it is different from `LENGTH`
-  - `DIR` is available to reverse one-way links that are drawn in the wrong direction. It is preferred to reverse these links or to draw them in the correct location.
+  - `DIR` is available to reverse one-way links that are drawn in the wrong direction. It is preferred to reverse these links or to draw them in the correct direction.
   
 The possible values of `FACTYPE` are described in the table below:
 
@@ -114,20 +139,3 @@ The possible values of `FACTYPE` are described in the table below:
 |      10|Low-speed Ramp               |
 |      11|Centroid Connector           |
 |      12|External Station Connector   |
-
-### Coding Scenarios
-The following attributes should not be changed because they are constructed by
-Cube: `A`, `B`, `LENGTH`. The `AAWDT`, `TMS_ID`, and `SCREENLN` fields are only used for model
-validation. `TUNNEL` and `BRIDGE` are purely informational, and do not affect
-any model results.
-
-Other fields in the input network may be changed as necessary to represent the
-scenario under study. Fields that affect the link capacity are `FACTYPE`,
-`LANES`, and `POST_SPD`. These same fields affect the free-flow travel time,
-plus `LENGTH` or `DISTANCE` (the longer of the two is used). The `*_PHB` fields
-will prohibit certain vehicle types from using that link.
-
-New links will require the analyst to alter each of the network fields;
-documentation on drawing new links is available in the CUBE application manager.
-It is often easier to copy and paste an existing link with similar attributes
-than to draw an entirely new one.
