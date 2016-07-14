@@ -50,6 +50,7 @@
 \fi
 
 \usepackage{graphicx}
+\setkeys{Gin}{width=\linewidth}
 \usepackage{fullpage}
 \usepackage{longtable}
 \usepackage{booktabs}
@@ -60,6 +61,8 @@
 
 \chapter*{Introduction}
 \input{Home}
+
+\section{Quick Start} \input{Quick-Start}
 
 \chapter{Model Use}
 \section{Setup and Organization} \input{Installation}
@@ -80,8 +83,13 @@
 
 \appendix
 \chapter{Input Files}
-\section{Highway and Transit Networks}\include{Networks}
+\section{Highway Networks}\include{Highway-Networks}
+\section{Transit Networks}\include{Transit-Networks}
 \section{Socioeconomic Data}\include{SE_data}
+
+\chapter{Output Files}
+\section{Daily Highway Network}\include{Highway-Assignment}
+\section{Transit Route Loadings}\include{Transit-Loading}
 
 
 \end{document}
