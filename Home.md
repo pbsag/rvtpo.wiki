@@ -15,7 +15,7 @@ performance measures. The guide is part of a
 [GitHub repository](https://github.com/pbsag/rvtpo) that contains the complete model
 source code.  
 
-This guide is broken into two primary sections, navigable by the sidebar to the right.
+This guide is broken into two primary sections, navigable by the sidebar to the right. There is also a [Quick Start](Quick-Start) guide with step-by-step instructions on downloading the model and running the base scenario.
 
 The first section contains instructions for using the model, including:
 
@@ -35,9 +35,10 @@ The second section gives detail on the individual sub-modules:
   - [Transit paths and assignment](Transit)
 
 ### Model Fact
-Last update: May 2016
-Base year: 2012
-Forecast year:2040
+
+  - Last update: July 2016
+  - Base year: 2012
+  - Forecast year:2040
 
 
 ### Print version of this guide
