@@ -88,6 +88,7 @@ based on the [link attributes](Highway-Networks):
   - `ATYPE`: calculated area type, see [above](Network-Setup#area-type).
   
 Additionally, the calculation assumes that the terrain is "rolling" throughout the RVTPO region.
+Capacity at level of service E is used as link capacity in the model.
 
 ## Initial skims
 
