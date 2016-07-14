@@ -9,7 +9,7 @@ In this section you will download the source files for the model and set up your
   3. Extract the downloaded zip file (`rvtpo-$(version).zip`) to where you will run the model. A common location is `C:\projects`. If using the Windows extract utility, right-click on the zip file and extract to `C:\projects`, as shown below. ![](images/extract_zip.png) This will create a new folder, `C:\project\rvtpo-$(version)`, which we will call the *model folder*, or `model\`. *Note that you may install the model to any file path that you may write to and that has enough space, though the images in this page use `C:\projects\rvtpo-$(0.1.4)` as `model`*.
   4. Return to the [releases page](https://github.com/pbsag/rvtpo/releases) and download the `R.zip` file, which contains the R installation and libraries for the RVTPO model.
   5. Move the downloaded `R.zip` file to `model/R/R.zip`, and overwrite the dummy file that is already there (see the [installation](Installation/###git-lfs) page for details). 
-  6. Extract the contents of `R.zip` to `model/R`. This should leave you with new `model/R/R-3.2.2` and `model/R/Rtools` folders, as shown below. ![](images/r_dir.png)
+  6. Extract the contents of `R.zip` to `model/R`. This should leave you with new `model/R/R-3.2.2` folder, as shown below. ![](images/r_dir.png)
   
 The model is now installed on your system.
 
