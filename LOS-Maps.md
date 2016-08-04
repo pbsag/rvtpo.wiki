@@ -16,4 +16,5 @@ The `.mxd` templates contain more information than what is often displayed in a 
 
 ![LOS map in CUBE](images/Cube_LOS_mxd.png)
 
+
 ![LOS map in ArcGIS](images/ArcGIS_LOS_mxd.png)
