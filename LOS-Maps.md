@@ -1,5 +1,5 @@
 # Level of Service Maps
-The Level of Service (LOS) Maps are generated based on the final highway assignment results. These maps are saved as ArcGIS `.mxd` templates. The map templates are added to Data pane under `Output`. The `.mxd` templates point to `output\output.gdb` file which contains the final highway assignment file, `output\loaded_network.net`.
+The Level of Service (LOS) Maps are generated based on the final highway assignment results. These maps are saved as ArcGIS `.mxd` templates. The map templates are added to Data pane under `Output\Maps`. The `.mxd` templates point to `output\output.gdb` file which contains the final highway assignment file, `output\loaded_network.net`.
 
 ![LOS Map Template](images/LOS_map_template.png)
 
