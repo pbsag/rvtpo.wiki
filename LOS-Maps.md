@@ -14,6 +14,6 @@ LOS Maps represent link level volume-to-capacity ratios for daily and four time 
 
 The `.mxd` templates contain more information than what is often displayed in a CUBE window. To take advantage of all ArcGIS features, it is recommend to open these templates in ArcGIS. The following figures show the difference.
 
-![LOS map in CUBE](images/Cube_LOS_mxd.png)
+![LOS map in CUBE](images/LOS_map_template.png)
 
 ![LOS map in ArcGIS](images/ArcGIS_LOS_mxd.png)
