@@ -1,7 +1,7 @@
 # Level of Service Maps
 The Level of Service (LOS) Maps are generated based on the final highway assignment results. These maps are saved as ArcGIS `.mxd` templates. The map templates are added to Data pane under `Output\Maps`. The `.mxd` templates point to `output\output.mdb` file which contains the final highway assignment file, `output\loaded_network.net`.
 
-![LOS map templates](images/los_maps.png)
+![LOS Map Template](images/LOS_maps.png)
 
 LOS Maps represent link level volume-to-capacity ratios for daily and four time periods. The following are the definitions of LOS:
 
