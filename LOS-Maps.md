@@ -12,7 +12,6 @@ LOS Maps represent link level volume-to-capacity ratios for daily and four time 
 | 0.9 - 1.1 | Congested           |
 | > 1.1     | Over Congested      |
 
-
 The `.mxd` templates contain more information than what is often displayed in a CUBE window. To take advantage of all ArcGIS features, it is recommend to open these templates in ArcGIS. The following figures show the difference.
 
 ![LOS map in CUBE](images/Cube_LOS_map.png)
