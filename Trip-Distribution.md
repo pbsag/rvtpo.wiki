@@ -73,7 +73,7 @@ are calculated based on the utility functions, a shadow price is added to the
 utility of each destination with the objective of matching a pre-specified
 number of trip attractions to the zone.
 
-### Model coefficients (**Model coefficients are not consistent with the model?, need update**)
+### Model coefficients 
 
 The calibrated destination choice model parameters are found in [`Params/DESTCHOICE_PARAMETERS.DBF`](https://github.com/pbsag/rvtpo/blob/master/Params/DESTCHOICE_PARAMETERS.DBF), and are reproduced in the table below.
 
@@ -90,14 +90,14 @@ The calibrated destination choice model parameters are found in [`Params/DESTCHO
 | Distance squared    | 0.0137    | 0.0261    | 0.0166    | -0.0032  |
 | Distance cubed      | -0.0002   | -0.0005   | -0.0004   | 0        |
 | Log distance        | 0.7066    | -0.4212   | -0.9034   | -1.5665  |
-| Intrazonal constant | -0.391821 | 0.342018  | -0.127644 | 2.00467  |
-| 0-1 mile            | -0.64     | -3.062471 | -0.827009 | -2.63    |
-| 1-2 mile            | -0.63     | -1.019556 | -0.798479 | 0        |
-| 2-3 mile            | -0.55     | -0.555743 | 0.315899  | 0.42     |
-| 3-4 mile            | -0.46     | -0.386087 | 0.103824  | 0.51     |
-| 4-5 mile            | -0.45     | -0.1666   | 0.014796  | 0.63     |
-| 5-6 mile            | -0.28     | 0.015199  | 0.273107  | 0.63     |
-| 6-7 mile            | 0.05      | 0.07388   | 0.476122  | 0.54     |
+| Intrazonal constant |   0.243186|  0.028256|  0.232231|  0.921574|
+| 0-1 mile            |  -0.640000| -4.568915| -2.421427| -5.362200|
+| 1-2 mile            | -0.630000| -1.173624| -1.005186| -0.713100|
+| 2-3 mile            |-0.550000| -0.649630|  0.382184| -0.049300| 
+| 3-4 mile            |-0.460000| -0.408932|  0.301452|  0.239100| 
+| 4-5 mile            |-0.450000| -0.172694|  0.317626|  0.471100| 
+| 5-6 mile            | -0.681716|  0.134779|  0.542210|  0.654200| 
+| 6-7 mile            |0.562243|  0.242708|  0.831123|  0.694000| 
 
 The shadow price is calculated dynamically within the model, but there is a
 template framework that the model uses at [`Params/HBW_shadowPrice.dbf`](https://github.com/pbsag/rvtpo/blob/master/Params/HBW_shadowPrice.dbf).
