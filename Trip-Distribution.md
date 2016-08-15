@@ -73,7 +73,7 @@ are calculated based on the utility functions, a shadow price is added to the
 utility of each destination with the objective of matching a pre-specified
 number of trip attractions to the zone.
 
-### Model coefficients
+### Model coefficients (**Model coefficients are not consistent with the model?, need update**)
 
 The calibrated destination choice model parameters are found in [`Params/DESTCHOICE_PARAMETERS.DBF`](https://github.com/pbsag/rvtpo/blob/master/Params/DESTCHOICE_PARAMETERS.DBF), and are reproduced in the table below.
 
