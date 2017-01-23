@@ -8,7 +8,9 @@ included in [rvtpo_usersguide.tex](rvtpo_usersguide.tex). The entire process is 
 
 ```sh
 git clone https://github.com/pbsag/rvtpo.wiki.git
+cd rvtpo.wiki
 make all
 ```
 
-This assumes that you have `pdflatex`, `pandoc`, and GNU make on your path.
+This assumes that you have `pdflatex`, `pandoc`, and GNU make on your path. You
+can also build a Word `.docx` output with `make docx`.

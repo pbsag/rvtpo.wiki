@@ -5,3 +5,4 @@
 *.tex
 !rvtpo_usersguide.tex
 *.out
+*.docx
